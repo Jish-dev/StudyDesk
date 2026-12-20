@@ -1,0 +1,17 @@
+{
+  "name": "studydesk-mern",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "node backend/scripts/local.mjs",
+    "seed": "node backend/scripts/local.mjs seed",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test": "npm --prefix frontend test && npm --prefix backend test",
+    "configure:vercel": "node frontend/scripts/vercel.mjs"
+  }
+}
