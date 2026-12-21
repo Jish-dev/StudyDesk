@@ -2,8 +2,8 @@
 {
   "rewrites": [
     {
-      "source": "/api/v1/:path*",
-      "destination": "https://studydesk-5r6g.onrender.com/api/v1/:path*"
+      "source": "/api/v1/(.*)",
+      "destination": "https://studydesk-5r6g.onrender.com/api/v1/$1"
     },
     {
       "source": "/(.*)",
